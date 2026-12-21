@@ -66,6 +66,7 @@
                 "src/assets/**",
                 "env.d.ts",
                 "index.html",
+                "public/privacy.html",
                 "eslint.config.js",
                 "vite.config.ts",
                 "vitest.config.ts"

@@ -15,6 +15,7 @@ const appName: string = import.meta.env.VITE_APP_NAME;
 const appDescription: string = import.meta.env.VITE_APP_DESCRIPTION;
 const logoUrl: string = `${import.meta.env.BASE_URL}logo.svg`;
 const repoUrl = 'https://github.com/Niekes/polify';
+const privacyUrl = `${import.meta.env.BASE_URL}privacy.html`;
 </script>
 
 <template>
@@ -52,8 +53,10 @@ const repoUrl = 'https://github.com/Niekes/polify';
                 style="position-anchor: --navbar-menu"
             >
                 <slot name="secondary" />
+                <a class="btn btn-ghost btn-sm" :href="privacyUrl">Privacy</a>
                 <a class="btn btn-ghost btn-sm" :href="repoUrl" target="_blank"> GitHub </a>
             </div>
+            <a class="btn btn-ghost btn-sm max-sm:hidden" :href="privacyUrl">Privacy</a>
             <a
                 class="btn btn-ghost btn-circle max-sm:hidden"
                 :href="repoUrl"

@@ -47,6 +47,13 @@
         <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <meta name="theme-color" content="#1c243f" />
+        <!-- self-hosted Umami, no cookies; data-domains keeps localhost and CI out of the stats -->
+        <script
+            defer
+            src="https://umami.niekes.com/script.js"
+            data-website-id="391c6cde-93bd-40da-b38c-177b1fdd0686"
+            data-domains="polify.niekes.com,www.polify.niekes.com"
+        ></script>
     </head>
     <body>
         <div id="app"></div>
